@@ -1,4 +1,4 @@
-EduPredict: Student Success Forecasting
+##EduPredict: Student Success Forecasting
 📌 Project Overview
 EduPredict is a machine learning-based system designed to forecast student academic success. By analyzing internal assessment data and student patterns, the project provides early predictions to help educators intervene and support students effectively.
 
